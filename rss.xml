@@ -6,8 +6,16 @@
     <link>https://daehantax.com/info.html</link>
     <description>대한세무법인이 전하는 절세정보와 세법개정 소식.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 13 Nov 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://daehantax.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>종합부동산세는 12월 15일까지 — 300만원이 넘으면 분납, 1주택 고령·장기보유자는 납부유예도 가능합니다</title>
+      <link>https://daehantax.com/post/comprehensive-property-tax-2026-payment-installment.html</link>
+      <guid isPermaLink="true">https://daehantax.com/post/comprehensive-property-tax-2026-payment-installment.html</guid>
+      <description>국세청은 2026년 11월 24일부터 2026년 귀속 종합부동산세 고지서를 보냈고, 납부기한은 2026년 12월 15일(화)입니다. 세액(농어촌특별세 포함)이 300만원을 넘으면 2027년 6월 15일까지 이자 없이 나눠 낼 수 있고, 요건을 갖춘 1세대 1주택 고령자·장기보유자는 2026년 12월 12일까지 납부유예를 신청할 수 있습니다.</description>
+      <category>절세정보</category>
+      <pubDate>Thu, 26 Nov 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>재건축 단계별 회계·세무 ② 추진위원회 — 준비위원회부터 승인·고유번호까지</title>
       <link>https://daehantax.com/post/reconstruction-stage2-committee.html</link>
@@ -239,14 +247,6 @@
       <description>R&amp;D·투자 세액공제에 지방우대계수(1.0~1.5)가 신설되고 접대비 적격증빙 기준이 3만원에서 5만원으로 오릅니다. 중소기업 졸업 시 감면이 한 번에 끊기지 않도록 &#39;점감구조&#39;도 도입됩니다. 확정 전 정부안입니다.</description>
       <category>세법개정</category>
       <pubDate>Thu, 06 Aug 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>세제개편안 ① 소득세 — 부양가족 공제 문턱은 낮아지고, 신용카드 공제는 줄어듭니다</title>
-      <link>https://daehantax.com/post/tax-reform-2026-income.html</link>
-      <guid isPermaLink="true">https://daehantax.com/post/tax-reform-2026-income.html</guid>
-      <description>부양가족 기본공제 소득요건이 100만원에서 300만원으로 완화되고 월세 세액공제 한도가 늘어나는 반면, 신용카드 소득공제 추가공제 대상에서 &#39;대중교통&#39;이 빠지고 혼인·출산 세액공제는 종료되는 안입니다. 확정 전 정부안입니다.</description>
-      <category>세법개정</category>
-      <pubDate>Wed, 05 Aug 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
