@@ -750,7 +750,8 @@ del { color: var(--gray-500); font-weight: 400; text-decoration: line-through; t
 .barcmp { display: grid; gap: 1.15rem; }
 .barcmp__row { display: grid; gap: 0.4rem; }
 .barcmp__label { font-size: var(--fs-xs); font-weight: 700; color: var(--gray-700); }
-.barcmp__bars { display: grid; gap: 2px; }
+/* 오른쪽 여백은 막대 끝 금액 글자 자리 — 100% 막대에서도 화면 밖으로 나가지 않게 */
+.barcmp__bars { display: grid; gap: 2px; padding-right: 5rem; }
 .barcmp__bar { display: flex; align-items: center; gap: 0.5rem; }
 .barcmp__fill {
   height: 0.85rem;
