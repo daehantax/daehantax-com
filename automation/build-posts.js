@@ -327,9 +327,13 @@ const FOOTER = `
 /* ---------- 본문 ---------- */
 
 /* 영상 글 본문은 간단한 마크다운으로 받는다:
-   "## 소제목", "### 작은 제목", "- 목록", "**굵게**", 빈 줄로 문단 구분 */
+   "## 소제목", "### 작은 제목", "- 목록", "**굵게**", "~~취소선~~", 빈 줄로 문단 구분 */
 function inlineMD(t) {
-  return esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  return strikeHTML(esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"));
+}
+/* "~~바뀐 내용~~" → 취소선. 일반 글 본문에서도 쓴다 */
+function strikeHTML(html) {
+  return html.replace(/~~(.+?)~~/g, "<del>$1</del>");
 }
 function markdownHTML(md) {
   const out = [];
@@ -467,7 +471,7 @@ function bodyHTML(a) {
           .split(/\n{2,}/)
           .map((p) => p.trim())
           .filter(Boolean)
-          .map((p) => `          <p>${esc(p).replace(/\n/g, "<br>")}</p>`)
+          .map((p) => `          <p>${strikeHTML(esc(p)).replace(/\n/g, "<br>")}</p>`)
           .join("\n");
 
   const linkBtn =

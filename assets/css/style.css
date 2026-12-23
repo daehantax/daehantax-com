@@ -715,6 +715,9 @@ a.service-card:hover { background: var(--bg-off); }
 .kpi__change { display: flex; align-items: baseline; gap: 0.55rem; flex-wrap: wrap; }
 .kpi__now { font-size: 1rem; font-weight: 600; color: var(--gray-500); text-decoration: line-through; text-decoration-thickness: 1px; }
 .kpi__arrow { color: var(--gold); font-weight: 800; }
+/* 발표안과 달라진 내용: 취소선(del) + 확정 내용(.fixed) */
+del { color: var(--gray-500); font-weight: 400; text-decoration: line-through; text-decoration-thickness: 1px; }
+.fixed { color: var(--navy); font-weight: 700; }
 .kpi__new { font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 900; letter-spacing: -0.02em; color: var(--navy); }
 .kpi__note { font-size: var(--fs-xs); color: var(--gray-500); }
 
